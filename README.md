@@ -1,4 +1,4 @@
-# evently_app_c21
+# evently_app
 
 A new Flutter project.
 
